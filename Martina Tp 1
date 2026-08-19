@@ -1,0 +1,12 @@
+void main() {
+
+  // Este es un comentario
+
+  /*
+   * Esto es un comentario multilinea
+   * Hola de nuevo
+   */
+
+  print("Hola, soy Martina Correa");
+  print("Esta es la presentación de mi proyecto 2026");
+}
